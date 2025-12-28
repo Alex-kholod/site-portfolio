@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<main class="container my-5">
+
+  <section id="contacts">
+    <h2 class="text-primary fw-bold mb-4 text-center">Связаться со мной</h2>
+
+    <div class="row justify-content-center mb-5">
+      <div class="col-md-4 mb-3">
+        <div class="card text-center shadow-sm border-0 h-100">
+          <div class="card-body">
+            <i class="bi bi-envelope-fill fs-2 text-primary mb-3"></i>
+            <h5>Email</h5>
+            <a href="mailto:al.kholodkov@gmail.com" class="text-decoration-none">al.kholodkov@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-3">
+        <div class="card text-center shadow-sm border-0 h-100">
+          <div class="card-body">
+            <i class="bi bi-telegram fs-2 text-primary mb-3"></i>
+            <h5>Telegram</h5>
+            <a href="https://t.me/alkholodkov" class="text-decoration-none" target="_blank">@alkholodkov</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-3">
+        <div class="card text-center shadow-sm border-0 h-100">
+          <div class="card-body">
+            <i class="bi bi-github fs-2 text-primary mb-3"></i>
+            <h5>GitHub</h5>
+            <a href="https://github.com/Alex-kholod" class="text-decoration-none" target="_blank">github.com/Alex-kholod</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="card border-0 shadow-sm">
+          <div class="card-body">
+            <h5 class="text-black mb-3 text-md-center">Форма обратной связи</h5>
+            <form id="contact-form" novalidate>
+              <div class="mb-3">
+                <label for="name" class="form-label">Имя</label>
+                <input type="text" class="form-control" id="name" required>
+              </div>
+              <div class="mb-3">
+                <label for="phone" class="form-label">Телефон</label>
+                <input type="phone" class="form-control" id="phone" required>
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Комментарий</label>
+                <textarea class="form-control" id="message" rows="4"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary px-4">Отправить</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  document.getElementById('contact-form').addEventListener('submit', e => {
+    e.preventDefault();
+    alert('Спасибо! Сообщение отправлено.');
+    e.target.reset();
+  });
+</script>
+</body>
+</html>

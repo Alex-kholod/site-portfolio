@@ -1,0 +1,204 @@
+/* Основные цвета */
+:root {
+    --primary-color: #1e3a8a;
+    --secondary-color: #3b82f6;
+    --text-color: #ffffff;
+    --bg-color: #f3f4f6;
+}
+
+/* Сброс стилей */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: #111;
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    padding: 1rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin: 0 1rem;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--primary-color);
+}
+
+.footer a {
+    text-decoration: none;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+
+/* Контейнер */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Карточки проектов */
+.project-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 1rem;
+    margin: 1rem;
+    flex: 1 1 300px;
+}
+
+.projects-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Блок обо мне и компетенции */
+#about-skills {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-top: 2rem;
+    flex-wrap: wrap; /* для адаптивности */
+}
+
+/* Фото */
+.profile-photo {
+    width: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Правая часть */
+.about-right {
+    flex: 1;
+    min-width: 250px;
+}
+
+.about-right h2 {
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+.about-right p {
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+/* Отзывы */
+#reviews {
+    margin-top: 3rem;
+}
+
+#reviews h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.review {
+    background: #ffffff;
+    border-left: 4px solid var(--secondary-color);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Дополнительные стили поверх Bootstrap */
+body {
+    background-color: var(--bg-color);
+}
+
+h2, h3 {
+    color: var(--primary-color);
+}
+
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+#contacts .card {
+    position: relative;
+    overflow: hidden;
+}
+
+#contacts .card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 6px;
+    width: 100%;
+    background: var(--secondary-color);
+}
+
+/* Контейнер картинки для проектов */
+.card-img-top-wrapper {
+    height: 200px;      
+    overflow: hidden;    
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+}
+
+.card-img-top-wrapper img {
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .projects-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #about-skills {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .about-right {
+        margin-top: 1rem;
+    }
+
+    .profile-photo {
+        width: 180px;
+    }
+}
